@@ -5,7 +5,7 @@ pragnesh@github:~$ focus
 Turning real product ideas into reliable, end-to-end software.
 ```
 
-# Hi, I'm Pragnesh
+# Hi, [I'm Pragnesh](https://www.pragneshprajapati.com/)
 
 I'm a software engineer who enjoys owning the whole product path: shaping the data model and APIs, designing resilient backend flows, and building the interface people actually use.
 
